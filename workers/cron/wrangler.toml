@@ -1,0 +1,8 @@
+name = "controle-financeiro-cron"
+main = "index.ts"
+compatibility_date = "2024-11-01"
+[triggers]
+crons = ["0 */6 * * *"]   # a cada 6 horas
+[vars]
+APP_URL = "https://SEU-PROJETO.pages.dev"   # troque pela URL real
+# CRON_SECRET: wrangler secret put CRON_SECRET (mesmo valor configurado no Pages)
